@@ -16,3 +16,18 @@ yarn-debug.*
 yarn-error.*
 .DS_Store
 Thumbs.db
+
+# Background Backend YOLO raw datasets & training artifacts
+backend/yolo/datasets/
+backend/yolo/runs/
+backend/yolo/.ultralytics/
+backend/yolo/dataset_builder/raw_scraped/
+backend/yolo/dataset_builder/curated/
+backend/yolo/dataset_builder/CLIP_Curated/
+backend/yolo/dataset_builder/rejected_by_clip/
+backend/yolo/dataset_builder/walnutdata_hf_raw/
+*.pt
+
+# Python cache
+__pycache__/
+*.pyc
